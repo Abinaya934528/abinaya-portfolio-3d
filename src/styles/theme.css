@@ -1,0 +1,201 @@
+:root {
+  --charcoal: #0d0e11;
+  --charcoal-elevated: #15171c;
+  --charcoal-card: #191b20;
+  --deep-green: #10211c;
+  --bronze: #7d5b34;
+  --bronze-dark: #3e2e1c;
+  --gold: #e6b86a;
+  --gold-soft: #f5d89e;
+  --teal: #3e7c75;
+  --cream: #f4ede0;
+  --cream-muted: #bfb6a6;
+  --border-gold: rgba(230, 184, 106, 0.22);
+  --border-subtle: rgba(244, 237, 224, 0.1);
+  --shadow-cinematic: 0 24px 60px -18px rgba(0, 0, 0, 0.75);
+  --shadow-gold: 0 12px 34px -12px rgba(230, 184, 106, 0.32);
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--charcoal);
+  color: var(--cream);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--charcoal);
+  color: var(--cream);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: rgba(230, 184, 106, 0.35);
+  color: var(--cream);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--charcoal);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bronze);
+  border-radius: 999px;
+  border: 2px solid var(--charcoal);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.section-shell {
+  position: relative;
+  z-index: 2;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 5.5rem 1.5rem;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: rgba(230, 184, 106, 0.1);
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-gold);
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  line-height: 1.12;
+  color: var(--cream);
+  margin: 0.9rem 0 0.75rem;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  color: var(--cream-muted);
+  font-size: 1.03rem;
+  line-height: 1.68;
+  max-width: 680px;
+  margin: 0;
+}
+
+.cinematic-card {
+  background: linear-gradient(160deg, rgba(25, 27, 32, 0.94) 0%, rgba(16, 23, 21, 0.92) 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: 22px;
+  box-shadow: var(--shadow-cinematic);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.cinematic-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-gold);
+  box-shadow: 0 28px 64px -16px rgba(0, 0, 0, 0.85), var(--shadow-gold);
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: linear-gradient(135deg, #e6b86a 0%, #c79040 100%);
+  color: #110f0c;
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 1.5rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.93rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: var(--shadow-gold);
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+}
+
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: rgba(21, 23, 28, 0.85);
+  color: var(--cream);
+  border: 1px solid var(--border-gold);
+  border-radius: 999px;
+  padding: 0.82rem 1.4rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-outline-gold:hover {
+  background: rgba(230, 184, 106, 0.12);
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.btn-teal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: rgba(62, 124, 117, 0.22);
+  color: var(--cream);
+  border: 1px solid rgba(62, 124, 117, 0.55);
+  border-radius: 999px;
+  padding: 0.82rem 1.4rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-teal:hover {
+  background: rgba(62, 124, 117, 0.36);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .section-shell {
+    padding: 4rem 1.1rem;
+  }
+}
